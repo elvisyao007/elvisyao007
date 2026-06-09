@@ -20,5 +20,4 @@ Gemma 4 / Swallow / ELYZA-JP · Next.js + Supabase · RTX 5090 (Ubuntu)
 
 **Writing & building**
 - Blog (JP): [zenn.dev/elvisyao](https://zenn.dev/elvisyao)
-- Blog (EN): coming soon
-- Site: coming soon
+- Blog (EN): [dev.to/elvisyao007](https://dev.to/elvisyao007)
